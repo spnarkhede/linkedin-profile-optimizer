@@ -1,0 +1,20 @@
+{
+  "name": "linkedin-profile-optimizer",
+  "interface": {
+    "displayName": "LinkedIn Profile Optimizer"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-profile-optimizer",
+      "source": {
+        "source": "local",
+        "path": "./.codex-marketplace/linkedin-profile-optimizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

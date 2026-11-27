@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.owner-token
+.vercel/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.python/
+.uv-cache/
+prompts/
+master-prompts/
+private/
+backups/
+*.zip

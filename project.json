@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-profile-optimizer",
+  "version": "1.0.0",
+  "author": {
+    "name": "Shubham Narkhede",
+    "url": "https://www.shubhamnarkhede.com"
+  },
+  "website": "https://www.shubhamnarkhede.com",
+  "github": "https://www.github.com/spnarkhede",
+  "skillCount": 31,
+  "mcpUrl": null,
+  "status": "Backend connection not configured"
+}

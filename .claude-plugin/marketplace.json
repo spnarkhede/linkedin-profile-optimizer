@@ -1,0 +1,25 @@
+{
+  "name": "linkedin-profile-optimizer",
+  "owner": {
+    "name": "Shubham Narkhede",
+    "url": "https://www.shubhamnarkhede.com"
+  },
+  "metadata": {
+    "description": "Private-backend LinkedIn profile, branding, content, photo and resume workflows. Public routing skills; master prompts remain on the owner-hosted MCP."
+  },
+  "plugins": [
+    {
+      "name": "linkedin-profile-optimizer",
+      "version": "1.0.0",
+      "description": "Private-backend LinkedIn profile, branding, content, photo and resume workflows. Public routing skills; master prompts remain on the owner-hosted MCP.",
+      "author": {
+        "name": "Shubham Narkhede",
+        "url": "https://www.shubhamnarkhede.com"
+      },
+      "homepage": "https://www.shubhamnarkhede.com",
+      "license": "MIT",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

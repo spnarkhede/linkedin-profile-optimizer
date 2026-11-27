@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "linkedin-profile-optimizer",
+  "version": "1.0.0",
+  "author": {
+    "name": "Shubham Narkhede",
+    "url": "https://www.shubhamnarkhede.com"
+  },
+  "description": "Private-backend LinkedIn profile, branding, content, photo and resume workflows. Public routing skills; master prompts remain on the owner-hosted MCP.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LinkedIn Profile Optimizer",
+        "shortDescription": "LinkedIn growth toolkit",
+        "longDescription": "Private-backend LinkedIn profile audits, branding, content planning and lead generation. Requires a connected service for workflow execution.",
+        "developerName": "Shubham Narkhede",
+        "category": "Productivity",
+        "brandColor": "#1D5CBD",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Turn my LinkedIn profile into a landing page.",
+          "Audit and score my LinkedIn profile.",
+          "Create my 30 day LinkedIn content calendar.",
+          "Give my LinkedIn profile screenshot a Brutal Reality Check.",
+          "Create my personalized LinkedIn banner.",
+          "Use LinkedIn Banner Style 2 to create my banner automatically from my profile and resume."
+        ],
+        "websiteURL": "https://www.shubhamnarkhede.com"
+      }
+    }
+  },
+  "homepage": "https://www.shubhamnarkhede.com",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "personal-branding",
+    "skills",
+    "mcp",
+    "claude-code",
+    "codex"
+  ]
+}
