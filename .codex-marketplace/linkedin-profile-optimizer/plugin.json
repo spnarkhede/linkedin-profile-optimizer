@@ -1,32 +1,32 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "linkedin-profile-optimizer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Shubham Narkhede",
     "url": "https://www.shubhamnarkhede.com"
   },
-  "description": "Private-backend LinkedIn profile, branding, content, photo and resume workflows. Public routing skills; master prompts remain on the owner-hosted MCP.",
+  "description": "LinkedIn profile optimization, personal branding, content marketing and lead-generation workflows by Shubham Narkhede.",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "LinkedIn Profile Optimizer",
-        "shortDescription": "LinkedIn growth toolkit",
-        "longDescription": "Private-backend LinkedIn profile audits, branding, content planning and lead generation. Requires a connected service for workflow execution.",
+        "displayName": "SN LinkedIn Profile Optimizer",
+        "shortDescription": "Optimize your LinkedIn profile",
+        "longDescription": "Build your professional LinkedIn presence with profile audits, headline and About rewrites, resume support, banner and photo workflows, personal branding, content planning and lead-generation drafts. Protected workflows require the connected private service.",
         "developerName": "Shubham Narkhede",
         "category": "Productivity",
-        "brandColor": "#1D5CBD",
+        "brandColor": "#0A66C2",
         "capabilities": [],
         "defaultPrompt": [
-          "Turn my LinkedIn profile into a landing page.",
-          "Audit and score my LinkedIn profile.",
-          "Create my 30 day LinkedIn content calendar.",
-          "Give my LinkedIn profile screenshot a Brutal Reality Check.",
-          "Create my personalized LinkedIn banner.",
-          "Use LinkedIn Banner Style 2 to create my banner automatically from my profile and resume."
+          "Audit and optimize my LinkedIn profile.",
+          "Rewrite my LinkedIn headline and About section.",
+          "Create my personal branding strategy."
         ],
-        "websiteURL": "https://www.shubhamnarkhede.com"
-      }
+        "websiteURL": "https://www.shubhamnarkhede.com",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md"
     }
   },
   "homepage": "https://www.shubhamnarkhede.com",

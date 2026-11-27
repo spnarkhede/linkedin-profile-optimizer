@@ -4,7 +4,7 @@
 **Website:** https://www.shubhamnarkhede.com  
 **GitHub:** https://www.github.com/spnarkhede
 
-A bundle of **31 public routing skills**, packaged for Claude Code, Codex and portable plugin clients. It connects to a separately hosted private MCP server. This repository does not include master prompts, model credentials or the private server implementation.
+A bundle of **32 public routing skills**, packaged for Claude Code, Codex and portable plugin clients. It connects to a separately hosted private MCP server. This repository does not include master prompts, model credentials or the private server implementation.
 
 ## What this is
 

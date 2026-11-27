@@ -32,6 +32,9 @@ json('project.json', {...project, name: manifest.name, version: manifest.version
   author: manifest.author, website: manifest.homepage, skillCount: skills.length});
 const packageRoot = '.codex-marketplace/' + manifest.name + '/';
 const files = ['plugin.json', '.codex-plugin/plugin.json', 'mcp.json', 'SKILL.md', 'LICENSE', 'THIRD_PARTY_NOTICES.txt'];
+for (const asset of ['assets/icon.png', 'assets/logo.png']) {
+  if (fs.existsSync(path.join(root, asset))) files.push(asset);
+}
 for (const skill of skills) files.push('skills/' + skill + '/SKILL.md', 'skills/' + skill + '/agents/openai.yaml');
 for (const file of files) write(packageRoot + file, fs.readFileSync(path.join(root, file)));
 console.log('Synchronized ' + skills.length + ' public skills and compatibility metadata. No private directories accessed.');

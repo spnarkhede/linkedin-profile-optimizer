@@ -40,3 +40,5 @@ Choose the matching skill below. Each skill calls the owner-hosted MCP; it canno
 - `resume-linkedin-post-generator` — [instructions](skills/resume-linkedin-post-generator/SKILL.md)
 - `sales-lead-generation` — [instructions](skills/sales-lead-generation/SKILL.md)
 - `skills-that-get-you-found` — [instructions](skills/skills-that-get-you-found/SKILL.md)
+
+- `get-started` ? [instructions](skills/get-started/SKILL.md)

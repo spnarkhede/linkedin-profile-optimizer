@@ -38,6 +38,9 @@ if (portable.mcpServers['linkedin-private']) {
   assert.equal(Object.keys(legacy.mcpServers).length, 0);
 }
 const expectedMirror = ['plugin.json', '.codex-plugin/plugin.json', 'mcp.json', 'SKILL.md', 'LICENSE', 'THIRD_PARTY_NOTICES.txt'];
+for (const asset of ['assets/icon.png', 'assets/logo.png']) {
+  if (fs.existsSync(path.join(root, asset))) expectedMirror.push(asset);
+}
 for (const skill of skills) {
   const file = 'skills/' + skill + '/SKILL.md';
   const text = fs.readFileSync(path.join(root, file), 'utf8');
